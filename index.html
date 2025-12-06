@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Shopping Cart</h1>
+    <button id="darkToggle">Dark Mode</button>
+  </header>
+
+  <main>
+    <section class="add-section">
+      <h2>Add Item</h2>
+
+      <div class="form-group">
+        <input type="text" id="itemName" placeholder="Item Name" />
+        <input type="number" id="itemPrice" placeholder="Price" />
+        <input type="text" id="itemImage" placeholder="Image URL" />
+        <button id="addBtn">Add</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Your Cart</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Qty</th>
+            <th>Subtotal</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="cartBody"></tbody>
+      </table>
+
+      <div class="total">
+        Total: ₹<span id="totalPrice">0.00</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

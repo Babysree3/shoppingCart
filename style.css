@@ -1,0 +1,96 @@
+:root {
+  --bg: #f4f4f4;
+  --text: #000;
+  --card: #fff;
+}
+
+body.dark {
+  --bg: #1e1e1e;
+  --text: #fff;
+  --card: #2e2e2e;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+#darkToggle {
+  background: #555;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+main {
+  width: 80%;
+  margin: 2rem auto;
+  background: var(--card);
+  padding: 1.5rem;
+  box-shadow: 0 0 10px #aaa;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-group input {
+  padding: 10px;
+  flex: 1;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  background: royalblue;
+  border: none;
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+}
+
+img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.remove-btn {
+  background: crimson;
+  padding: 6px 10px;
+  border: none;
+  color: white;
+}
+
+.qty-btn {
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.total {
+  text-align: right;
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
